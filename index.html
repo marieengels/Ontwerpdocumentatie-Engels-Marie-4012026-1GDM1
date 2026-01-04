@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home - Marie Engels</title>
+
+  <!-- Tailwind -->
+  <link href="./dist/output.css" rel="stylesheet">
+
+  <style>
+    /* FIX: knoppen smal + naast elkaar */
+    .vertical-buttons {
+      display: flex !important;
+      justify-content: center !important;
+      align-items: center !important;
+      gap: 10px !important;
+      padding: 0;
+      list-style: none;
+    }
+
+    .vertical-buttons li {
+      margin: 0;
+      padding: 0;
+    }
+
+    .vertical-buttons a {
+      display: inline-block !important;
+      padding: 6px 14px;
+      border-radius: 8px;
+      width: auto !important;
+      white-space: nowrap;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body class="min-h-screen flex flex-col">
+
+  <!-- PAGE CONTENT -->
+  <main class="flex-1">
+    <div class="container mx-auto p-6 text-center text-white">
+
+        <!-- Naam -->
+        <div class="title marie-engels">
+            Marie Engels - 1GDM1 - Prototyping
+        </div>
+
+        <!-- Projecttitel -->
+        <div class="title text-3xl mt-2 font-bold" style="color: #e04084;">
+            Lost in Tra(i)nslation
+        </div>
+
+        <!-- Navigatieknoppen (nu naast elkaar + smal) -->
+        <div class="mt-8 flex justify-center">
+          <ul class="vertical-buttons font-medium">
+              <li><a href="index.html" class="home-btn">Home</a></li>
+              <li><a href="lesweek 1.html">Lesweek 1</a></li>
+              <li><a href="lesweek 2.html">Lesweek 2</a></li>
+              <li><a href="lesweek 3.html">Lesweek 3</a></li>
+              <li><a href="lesweek 4.html">Lesweek 4</a></li>
+              <li><a href="lesweek 5.html">Lesweek 5</a></li>
+              <li><a href="lesweek 6.html">Lesweek 6</a></li>
+              <li><a href="lesweek 7.html">Lesweek 7</a></li>
+              <li><a href="lesweek 8.html">Lesweek 8</a></li>
+              <li><a href="lesweek 9.html">Lesweek 9</a></li>
+              <li><a href="lesweek 10.html">Lesweek 10</a></li>
+              <li><a href="lesweek 11.html">Lesweek 11</a></li>
+              <li><a href="lesweek 12.html">Lesweek 12</a></li>
+          </ul>
+        </div>
+
+        <!-- UITLEG-KADER + PDF DOWNLOADS -->
+       <div class="mt-10 mx-auto max-w-2xl p-6 rounded-xl text-center"
+     style="
+       background: linear-gradient(135deg, #ffd1e6, #ff9ec4, #e04084);
+       color: rgb(255, 208, 249);
+       border-radius: 20px;
+       box-shadow: 0px 8px 25px rgba(224, 64, 132, 0.35);
+       font-family: Helvetica, Arial, sans-serif;
+     ">
+
+  <!-- PDF 1 -->
+  <a href="images/pdf/pdf- documentatie-1.pdf" download
+     style="font-weight: bold; text-decoration: underline; display: block; margin-bottom: 1rem;">
+     Download ontwerpdocumentatie (PDF)
+  </a>
+
+  <!-- PDF 2 -->
+  <a href="images/pdf/app eindresultaat-EngelsMarie.pdf" download
+     style="font-weight: bold; text-decoration: underline; display: block; margin-bottom: 1.5rem;">
+     Download app‑eindresultaat (PDF)
+  </a>
+
+  <p class="text-white" style="font-size: 1.1rem; line-height: 1.3; margin: 0;">
+    Dit is mijn ontwerpdocumentatie voor de opdracht
+    <strong>Lost in Tra(i)nslation</strong>.
+  </p>
+
+  <p class="text-white" style="font-size: 1.05rem; line-height: 1.3; margin-top: 0.8rem;">
+    Hier verzamel ik al mijn schetsen, prototypes, iteraties en reflecties
+    doorheen het volledige ontwerpproces.
+  </p>
+
+  <p class="text-white" style="font-size: 1.05rem; line-height: 1.3; margin-top: 0.8rem;">
+    Via de lesweken hierboven kan je mijn volledige traject volgen —
+    van eerste ideeën tot uitgewerkte schermen en interacties.
+  </p>
+
+</div>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="fixed bottom-0 left-0 w-full p-4 bg-white/50 backdrop-blur-sm text-sm text-gray-800 z-50">
+    <div class="relative w-full text-center">
+      <span>© 2025 Marie Engels — Prototyping — Lost in Tra(i)nslation — portfolio in progress</span>
+      <a href="https://github.com/marieengels/ontwerpdocumentatie-EngelsMarie-1GDM1.git" class="absolute right-0 top-1/2 -translate-y-1/2 text-pink-500 underline">Mijn laatste github‑upload</a>
+    </div>
+  </footer>
+
+  <script src="assets/lightbox.js"></script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tailwind Fonts Overview</title>
+    <link href="./dist/output.css" rel="stylesheet">
+
+<style>
+    .image-card {
+        width: 500px;              /* groter */
+        height: auto;
+        border: 2px solid #e3b0c9;
+        border-radius: 12px;
+        background-color: #fff0f5;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+        padding: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+        margin: 20px 0;            /* GEEN auto → blijft links */
+    }
+
+    .image-card img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+        border-radius: 8px;
+        display: block;
+    }
+
+    @media (max-width: 768px) {
+        .image-card {
+            width: 100%;
+        }
+    }
+</style>
+
+</head>
+
+<body class="min-h-screen flex flex-col">
+    <main class="flex-1">
+    <div class="container">
+
+    <!-- Naam -->
+<div class="title marie-engels">
+    Marie Engels - 1GDM1 - Prototyping
+</div>
+  <div class="title text-2xl mt-2" style="font-size: 2rem; margin-top: 0.5rem; color: #e04084;">
+            Lost in Tra(i)nslation
+        </div>
+
+        <div>
+            <ul class="vertical-buttons">
+                <li><a href="index.html" class="home-btn">home</a></li>
+            <li><a href="lesweek 1.html">lesweek 1</a></li>
+                <li><a href="lesweek 2.html">lesweek 2</a></li>
+                <li><a href="lesweek 3.html">lesweek 3</a></li>
+                <li><a href="lesweek 4.html">lesweek 4</a></li>
+                <li><a href="lesweek 5.html">lesweek 5</a></li>
+                <li><a href="lesweek 6.html">lesweek 6</a></li>
+                <li><a href="lesweek 7.html">lesweek 7</a></li>
+                <li><a href="lesweek 8.html">lesweek 8</a></li>
+                <li><a href="lesweek 9.html">lesweek 9</a></li>
+                <li><a href="lesweek 10.html">lesweek 10</a></li>
+            <li><a href="lesweek 11.html">lesweek 11</a></li>
+            <li><a href="lesweek 12.html">lesweek 12</a></li>
+            </ul>
+        </div>
+
+        <page>
+
+
+            <h1>lesweek 8</h1>
+            <h2>Van Figma-ontwerp naar visuele app-weergave</h2>
+<div class="image-card">
+    <img src="images/lesweek 8/app.png" alt="App mockup">
+</div>
+
+            <p>
+                De treinborden — het overzichtsscherm, het perronscherm en het wagonscherm — waren al volledig uitgewerkt in Figma. Deze ontwerpen vormden de basis voor de volgende stap in het project. Ze gaven een duidelijk beeld van de lay-out, de stijl en de informatie die op elk scherm getoond moest worden.
+            </p>
+
+            <div class="two-columns">
+                <div class="column">
+                    <p>
+                        In deze fase hebben we de bestaande Figma-schermen omgezet naar een echte app-omgeving. Hierbij hebben we vooral gefocust op het correct overbrengen van de visuele elementen, zodat de app er hetzelfde uitziet als de originele ontwerpen. De app bevat alle schermen, maar is nog niet interactief; het gaat vooral om een visuele presentatie van hoe de treinborden eruitzien binnen een applicatie.
+                    </p>
+                </div>
+
+                <div class="column">
+                    <p>
+                        Het proces gaf een goed inzicht in hoe Figma-ontwerpen vertaald kunnen worden naar een app. Hoewel de app op dit moment nog geen werkende functionaliteit heeft, vormt dit een belangrijke eerste stap richting een volledig interactieve toepassing. De volgende fase zal bestaan uit het toevoegen van dynamiek en functionaliteit zodat de treinborden echt gebruikt kunnen worden.
+                    </p>
+                </div>
+            </div>
+
+        </page>
+    </div>
+    </main>
+    <footer class="fixed bottom-0 left-0 w-full p-4 bg-white/50 backdrop-blur-sm text-sm text-gray-800 z-50">
+        <div class="relative w-full text-center">
+            <span>© 2025 Marie Engels — Prototyping — Lost in Tra(i)nslation — portfolio in progress</span>
+            <a href="https://github.com/marieengels/ontwerpdocumentatie-EngelsMarie-1GDM1.git" class="absolute right-0 top-1/2 -translate-y-1/2 text-pink-500 underline">Mijn laatste github‑upload</a>
+        </div>
+    </footer>
+    <script src="assets/lightbox.js"></script>
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tailwind Fonts Overview</title>
+
+  <link href="./dist/output.css" rel="stylesheet">
+
+  <!-- Extra CSS voor image popup -->
+  <style>
+    .app-image {
+      cursor: zoom-in;
+    }
+
+    .image-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.85);
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+    }
+
+    .image-overlay img {
+      max-width: 90%;
+      max-height: 90%;
+      border-radius: 12px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+    }
+
+    .close-btn {
+      position: absolute;
+      top: 20px;
+      right: 30px;
+      font-size: 40px;
+      color: white;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body class="min-h-screen flex flex-col">
+ <main class="flex-1">
+ <div class="container">
+
+    <!-- Naam -->
+<div class="title marie-engels">
+    Marie Engels - 1GDM1 - Prototyping
+</div>
+
+  <div class="title text-2xl mt-2" style="font-size: 2rem; margin-top: 0.5rem; color: #e04084;">
+            Lost in Tra(i)nslation
+        </div>
+    <div>
+      <ul class="vertical-buttons">
+        <li><a href="index.html" class="home-btn">home</a></li>
+        <li><a href="lesweek 1.html">lesweek 1</a></li>
+        <li><a href="lesweek 2.html">lesweek 2</a></li>
+        <li><a href="lesweek 3.html">lesweek 3</a></li>
+        <li><a href="lesweek 4.html">lesweek 4</a></li>
+        <li><a href="lesweek 5.html">lesweek 5</a></li>
+        <li><a href="lesweek 6.html">lesweek 6</a></li>
+        <li><a href="lesweek 7.html">lesweek 7</a></li>
+        <li><a href="lesweek 8.html">lesweek 8</a></li>
+        <li><a href="lesweek 9.html">lesweek 9</a></li>
+        <li><a href="lesweek 10.html">lesweek 10</a></li>
+        <li><a href="lesweek 11.html">lesweek 11</a></li>
+        <li><a href="lesweek 12.html">lesweek 12</a></li>
+      </ul>
+    </div>
+
+    <page>
+      <h1>lesweek 10</h1>
+      <h2>interactieve app</h2>
+
+      <a href="https://www.figma.com/design/fzOFXExdZbaKk7PN5JnJ8Y/app-trainslation--echte-?node-id=0-1&t=2ECC432DkMu7JXcA-1">
+        Bekijk Figma-document
+      </a>
+
+      <div class="two-columns">
+        <div class="column">
+          <p>
+            In deze lesweek heb ik gewerkt aan mijn interactieve app voor de treinschermen.
+            Met de link hierboven kan je mijn Figma-document bekijken, waarin je vlot
+            door de app kan navigeren. Ik heb zelfs een functie toegevoegd waarmee je 
+            een QR-code kan scannen om naar een perron te navigeren.
+            <br><br>
+            Tijdens de les heb ik klassikaal feedback gekregen. Op basis daarvan heb ik
+            mijn app aangepast. Een belangrijk punt dat ik verbeterd heb, is de taaloptie.
+            <br><br>
+            Moest het niet lukken om de link te openen via de knop, kan je deze kopiëren
+            en plakken in je browser:
+            <br>
+            https://www.figma.com/design/fzOFXExdZbaKk7PN5JnJ8Y/app-trainslation--echte-
+          </p>
+        </div>
+
+        <div class="column">
+          <img
+            src="images/lesweek 10/app.png"
+            alt="Screenshot van de interactieve app"
+            class="app-image"
+            onclick="openImage()"
+          >
+        </div>
+      </div>
+    </page>
+  </div>
+
+  <!-- Overlay -->
+  <div id="imageOverlay" class="image-overlay" onclick="closeImage()">
+    <span class="close-btn">&times;</span>
+    <img src="images/lesweek 10/app.png" alt="Vergrote app">
+  </div>
+
+  <!-- JS -->
+  <script>
+    function openImage() {
+      document.getElementById("imageOverlay").style.display = "flex";
+    }
+
+    function closeImage() {
+      document.getElementById("imageOverlay").style.display = "none";
+    }
+  </script>
+  </main>
+  <footer class="fixed bottom-0 left-0 w-full p-4 bg-white/50 backdrop-blur-sm text-sm text-gray-800 z-50">
+    <div class="relative w-full text-center">
+      <span>© 2025 Marie Engels — Prototyping — Lost in Tra(i)nslation — portfolio in progress</span>
+      <a href="https://github.com/marieengels/ontwerpdocumentatie-EngelsMarie-1GDM1.git" class="absolute right-0 top-1/2 -translate-y-1/2 text-pink-500 underline">Mijn laatste github‑upload</a>
+    </div>
+  </footer>
+  <script src="assets/lightbox.js"></script>
+</body>
+</html>

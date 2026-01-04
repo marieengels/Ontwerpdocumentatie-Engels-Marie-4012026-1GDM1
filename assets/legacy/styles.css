@@ -1,0 +1,211 @@
+/* ------------------------------
+   Fonts
+------------------------------ */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Montserrat:wght@300;400;500;700&display=swap');
+
+/* ------------------------------
+   Body & Background
+------------------------------ */
+body {
+    /* Bewegende (animated) achtergrondkleur - zachte roze/tinten gradient */
+    background: linear-gradient(270deg, #ffd1e6, #ff9ec4, #e04084, #7f3a5a);
+    background-size: 400% 400%;
+    animation: gradientShift 12s ease infinite;
+    color: #1a1a1a;
+    font-family: Helvetica, Arial, sans-serif; /* Helvetica als basis */
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+/* ------------------------------
+   General Containers
+------------------------------ */
+.container, .section {
+    max-width: 80vw;
+    margin: auto;
+    padding: 2rem;
+}
+
+/* ------------------------------
+   Animated gradient keyframes
+------------------------------ */
+@keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* ------------------------------
+   Titles
+------------------------------ */
+h1, h2, h3, h4, h5, h6 {
+    font-family: Helvetica, Arial, sans-serif; /* Helvetica voor alle headers */
+    color: #2b0d26;
+    margin-top: 1rem;
+}
+
+h1 { font-size: 2.5rem; }
+h2 { font-size: 2rem; color: #4a1a3b; }
+h3 { font-size: 1.6rem; }
+h4 { font-size: 1.4rem; }
+h5 { font-size: 1.2rem; }
+h6 { font-size: 1rem; }
+
+p, span, li {
+    line-height: 1.6;
+    margin-top: 1rem;
+    color: #333;
+    font-family: Helvetica, Arial, sans-serif;
+}
+
+/* ------------------------------
+   Buttons (All Links & Button Tags)
+------------------------------ */
+a, button {
+    display: inline-block;
+    background: linear-gradient(135deg, #ffd1e6, #ff9ec4);
+    padding: 14px 28px;
+    border-radius: 50px;
+    font-weight: 600;
+    text-decoration: none;
+    color: #fff;
+    border: none;
+    transition: all 0.3s ease;
+    box-shadow: 0px 6px 15px rgba(255, 158, 196, 0.3);
+    text-align: center;
+    cursor: pointer;
+}
+
+a:hover, button:hover {
+    background: linear-gradient(135deg, #ff9ec4, #e04084);
+    transform: translateY(-4px) scale(1.05);
+    box-shadow: 0px 10px 25px rgba(224, 64, 132, 0.5);
+}
+
+/* Special Home Button */
+.home-btn {
+    background: linear-gradient(135deg, #ffffff, #ffd1e6);
+    color: #e04084;
+    font-weight: 700;
+    border: 2px solid #e04084;
+    box-shadow: 0px 6px 15px rgba(224, 64, 132, 0.25);
+    transform: rotate(-2deg);
+}
+
+.home-btn:hover {
+    background: linear-gradient(135deg, #ffd1e6, #ff9ec4);
+    color: #fff;
+    transform: rotate(0deg) translateY(-4px) scale(1.05);
+    box-shadow: 0px 10px 25px rgba(224, 64, 132, 0.5);
+}
+
+/* ------------------------------
+   Two-column Layout
+------------------------------ */
+.two-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.column {
+    background: rgba(255, 255, 255, 0.85);
+    padding: 1.5rem;
+    border-radius: 20px;
+    box-shadow: 0px 8px 20px rgba(224, 64, 132, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.column:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 12px 30px rgba(224, 64, 132, 0.35);
+}
+
+/* ------------------------------
+   Image Hover / Click Effect
+------------------------------ */
+.img-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.img-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.img-card:hover img {
+    transform: scale(1.1);
+}
+
+.img-card:active img {
+    transform: scale(1.2);
+}
+
+.img-card:hover {
+    box-shadow: 0 10px 25px rgba(224, 64, 132, 0.5);
+}
+
+/* ------------------------------
+   Lists
+------------------------------ */
+ul, ol {
+    padding-left: 1.5rem;
+}
+
+/* ------------------------------
+   Vertical Buttons Menu (Optional)
+------------------------------ */
+.vertical-buttons {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 2rem 0;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.vertical-buttons li {
+    margin-bottom: 0;
+}
+
+/* ------------------------------
+   Mobile Responsive
+------------------------------ */
+@media (max-width: 768px) {
+    .two-columns {
+        grid-template-columns: 1fr;
+    }
+
+    .vertical-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    a, button {
+        width: 80%;
+        text-align: center;
+    }
+}
+
+/* ------------------------------
+   Marie Engels Highlight
+------------------------------ */
+.title.marie-engels {
+    font-family: Helvetica, Arial, sans-serif !important;
+    font-weight: 700 !important;
+    text-transform: capitalize !important;
+    letter-spacing: 1px !important;
+    color: #461d3f !important;
+    font-size: 1.8rem !important;
+    background: none !important;
+    padding: 0 !important;
+}

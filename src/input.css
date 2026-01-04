@@ -1,0 +1,194 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ------------------------------
+	 Legacy/project-specific styles moved into Tailwind build
+	 (kept mostly as-is but included inside layers so they
+		are bundled into `dist/output.css`)
+------------------------------ */
+
+@layer base {
+	/* Fonts import */
+	@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Montserrat:wght@300;400;500;700&display=swap');
+
+	body {
+		background: linear-gradient(270deg, #ffd1e6, #ff9ec4, #e04084, #7f3a5a);
+		background-size: 400% 400%;
+		animation: gradientShift 12s ease infinite;
+		color: #1a1a1a;
+		font-family: Helvetica, Arial, sans-serif;
+		min-height: 100vh;
+		margin: 0;
+		padding: 0;
+	}
+
+	@keyframes gradientShift {
+		0% { background-position: 0% 50%; }
+		50% { background-position: 100% 50%; }
+		100% { background-position: 0% 50%; }
+	}
+
+	h1, h2, h3, h4, h5, h6 {
+		font-family: Helvetica, Arial, sans-serif;
+		color: #2b0d26;
+		margin-top: 1rem;
+	}
+
+	h1 { font-size: 2.5rem; }
+	h2 { font-size: 2rem; color: #4a1a3b; }
+	h3 { font-size: 1.6rem; }
+	h4 { font-size: 1.4rem; }
+	h5 { font-size: 1.2rem; }
+	h6 { font-size: 1rem; }
+
+	p, span, li {
+		line-height: 1.6;
+		margin-top: 1rem;
+		color: #333;
+		font-family: Helvetica, Arial, sans-serif;
+	}
+
+	body { font-family: Helvetica, Arial, sans-serif; }
+
+	p {
+		margin-top: 0.8em;
+		line-height: 1.7;
+		font-size: 1rem;
+		color: #222;
+	}
+}
+
+@layer components {
+	/* General containers */
+	.container, .section {
+		max-width: 900px;
+		margin: 0 auto;
+		padding: 1.5rem;
+		padding-bottom: 6.5rem; /* reserve space for fixed footer */
+		box-sizing: border-box;
+	}
+
+	/* Buttons / links */
+	a, button {
+		display: inline-block;
+		background: linear-gradient(135deg, #ffd1e6, #ff9ec4);
+		padding: 14px 28px;
+		border-radius: 50px;
+		font-weight: 600;
+		text-decoration: none;
+		color: #fff;
+		border: none;
+		transition: all 0.3s ease;
+		box-shadow: 0px 6px 15px rgba(255, 158, 196, 0.3);
+		text-align: center;
+		cursor: pointer;
+	}
+
+	a:hover, button:hover {
+		background: linear-gradient(135deg, #ff9ec4, #e04084);
+		transform: translateY(-4px) scale(1.05);
+		box-shadow: 0px 10px 25px rgba(224, 64, 132, 0.5);
+	}
+
+	.home-btn {
+		background: linear-gradient(135deg, #ffffff, #ffd1e6);
+		color: #e04084;
+		font-weight: 700;
+		border: 2px solid #e04084;
+		box-shadow: 0px 6px 15px rgba(224, 64, 132, 0.25);
+		transform: rotate(-2deg);
+	}
+
+	.home-btn:hover {
+		background: linear-gradient(135deg, #ffd1e6, #ff9ec4);
+		color: #fff;
+		transform: rotate(0deg) translateY(-4px) scale(1.05);
+		box-shadow: 0px 10px 25px rgba(224, 64, 132, 0.5);
+	}
+
+	/* Columns: use CSS grid for predictable responsive behavior */
+	.two-columns {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: 1.5rem;
+		margin-top: 1.75rem;
+	}
+
+	.column {
+		background: rgba(255, 255, 255, 0.92);
+		padding: 1.25rem;
+		border-radius: 14px;
+		box-shadow: 0px 6px 18px rgba(224, 64, 132, 0.14);
+		transition: transform 0.24s ease, box-shadow 0.24s ease;
+	}
+
+	.column:hover { transform: translateY(-4px); box-shadow: 0px 10px 24px rgba(224, 64, 132, 0.28); }
+
+	/* Image card (support both .img-card and .image-card used in pages) */
+	.img-card, .image-card { position: relative; overflow: hidden; border-radius: 12px; cursor: pointer; transition: transform 0.32s ease, box-shadow 0.32s ease; max-width: 100%; }
+	.img-card img, .image-card img { width: 100%; height: auto; display: block; transition: transform 0.36s ease; }
+	.img-card:hover img, .image-card:hover img { transform: scale(1.05); }
+	.img-card:active img, .image-card:active img { transform: scale(1.08); }
+	.img-card:hover, .image-card:hover { box-shadow: 0 8px 22px rgba(224, 64, 132, 0.38); transform: translateY(-3px); }
+
+	/* make image cards responsive by default */
+	.image-card { max-width: 560px; margin-left: 0; margin-right: 0; }
+
+	ul, ol { padding-left: 1.5rem; }
+
+	.vertical-buttons { list-style: none; padding: 0; margin: 0 0 1.5rem 0; display: flex; justify-content: center; gap: 0.75rem; flex-wrap: wrap; align-items: center; }
+	.vertical-buttons li { margin: 0; }
+
+	/* Nav styles (from nav.css) */
+	.vertical-buttons { font-family: 'Montserrat', sans-serif; text-transform: uppercase; font-weight: 600; padding: 0; margin: 0 0 2rem 0; display: flex; flex-direction: row; gap: 12px; flex-wrap: wrap; }
+	.vertical-buttons li a { display: inline-block; width: auto; text-align: center; padding: 6px 12px; background: linear-gradient(135deg, #ffd1e6, #ff9ec4); color: #fff; text-decoration: none; border-radius: 9999px; font-size: 0.88rem; letter-spacing: 0.4px; border: none; box-shadow: 0px 6px 15px rgba(255, 158, 196, 0.22); transition: transform 0.18s ease, box-shadow 0.18s ease; }
+	.vertical-buttons li a:hover { background: linear-gradient(135deg, #ff9ec4, #e04084); color: #fff; transform: translateY(-4px) scale(1.04); box-shadow: 0px 10px 25px rgba(224,64,132,0.35); }
+
+	/* Forms */
+	form { margin: 0 auto; display: flex; flex-direction: column; gap: 15px; }
+	label { font-weight: bold; }
+	input, textarea { padding: 10px; font-size: 16px; border-radius: 4px; border: 1px solid #ccc; width: 100%; box-sizing: border-box; }
+	button { padding: 12px; font-size: 16px; border-radius: 4px; border: none; background-color: #1976d2; color: white; cursor: pointer; }
+	button:hover { background-color: #0f4c8c; }
+
+	/* Modal */
+	.modal { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; opacity: 0; pointer-events: none; transition: opacity 0.4s ease; z-index: 1000; }
+	.modal.show { opacity: 1; pointer-events: all; }
+	.modal-content { font-family: 'Montserrat'; background-color: #000000; color: #e5e5e5; padding: 30px 40px; border-radius: 8px; text-align: center; max-width: 400px; box-shadow: 0 2px 10px rgba(0,0,0,0.3); position: relative; }
+	.modal-content h2 { margin: 0 0 10px; color: #ffffff; }
+	.modal-content hp { margin: 0 0 10px; color: #ffffff; }
+	.modal-close { position: absolute; top: 10px; right: 15px; font-size: 20px; font-weight: bold; cursor: pointer; color: #929292; }
+	.modal-close:hover { color: #ffffff; }
+
+	/* remove conflicting flex override; grid is used above */
+
+	/* Typography adjustments */
+	h1 { font-size: 2.4rem; font-weight: 700; margin-top: 1rem; margin-bottom: 0.5rem; color: #111; }
+	h2 { font-size: 1.4rem; font-weight: 600; margin-top: 0.8rem; opacity: 0.7; color: #333; letter-spacing: 0.5px; }
+
+	/* Marie Engels highlight */
+	.title.marie-engels { font-family: Helvetica, Arial, sans-serif !important; font-weight: 700 !important; text-transform: capitalize !important; letter-spacing: 1px !important; color: #461d3f !important; font-size: 1.8rem !important; background: none !important; padding: 0 !important; }
+
+	/* Responsive tweaks */
+	@media (max-width: 768px) {
+		.two-columns { grid-template-columns: 1fr; gap: 1rem; }
+		.vertical-buttons { flex-direction: column; align-items: center; gap: 0.6rem; }
+		.vertical-buttons li a { width: 90%; padding: 10px 16px; font-size: 0.98rem; }
+		.container, .section { padding: 1rem; padding-bottom: 9rem; }
+		.image-card { width: 100%; max-width: 100%; }
+	}
+
+	/* Small visual polish overrides */
+	h1 { font-size: 2rem !important; line-height: 1.15; }
+	h2 { font-size: 1.25rem !important; line-height: 1.3; color: #4a1a3b; }
+
+	.home-btn { padding: 8px 16px; border-radius: 12px; box-shadow: 0px 6px 12px rgba(224,64,132,0.18); }
+	.vertical-buttons li a { padding: 6px 10px; }
+
+	.column { border-radius: 12px; box-shadow: 0px 8px 18px rgba(224,64,132,0.12); }
+
+	/* slightly larger footer gap to ensure no overlap */
+	.container { padding-bottom: 7.5rem; }
+
+}
